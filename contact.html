@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontaktieren Sie die Imkerei Stöcker – per Formular, Telefon oder E-Mail. Wir freuen uns auf Ihre Nachricht!">
+  <title>Kontakt – Imkerei Stöcker</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+<div id="cookie-banner">
+  <p>🍪 Keine werblichen Cookies – entspanntes Surfen!</p>
+  <button id="cookie-accept" class="btn btn-primary">Alles klar!</button>
+</div>
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="logo-icon">🐝</span>
+      <div class="nav-logo-text">
+        <span class="logo-main">Imkerei Stöcker</span>
+        <span class="logo-sub">Honig aus der Oberpfalz</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Die Imker</a>
+      <a href="locations.html">Standorte</a>
+      <a href="shop.html">Laden</a>
+      <a href="contact.html" class="active">Kontakt</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="gallery.html">Galerie</a>
+    </div>
+    <div class="nav-contact">
+      <a href="tel:+4996661888809">📞 09666 – 188809</a>
+      <a href="mailto:info@imkerei-stoecker.de">✉️ info@imkerei-stoecker.de</a>
+    </div>
+    <button class="hamburger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Kontakt</div>
+  <h1>Kontakt</h1>
+  <p>Wir freuen uns auf Ihre Nachricht – rund um Honig, Bienen oder Bestellungen</p>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-wrapper">
+      <!-- Info Column -->
+      <div>
+        <h2 class="section-heading fade-up">So erreichen Sie uns</h2>
+        <div class="divider" style="margin-left:0"></div>
+        <p class="fade-up" style="color:var(--text-light);margin-bottom:2rem;line-height:1.8">Haben Sie Fragen zu unseren Produkten, möchten eine Bestellung aufgeben oder einfach mehr über unsere Imkerei erfahren? Wir antworten so schnell wie möglich!</p>
+
+        <div class="contact-info-item fade-up">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <div class="contact-info-label">Telefon</div>
+            <div class="contact-info-value"><a href="tel:+4996661888809">+49 (0) 9666 – 188809</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item fade-up">
+          <div class="contact-info-icon">✉️</div>
+          <div>
+            <div class="contact-info-label">E-Mail</div>
+            <div class="contact-info-value"><a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item fade-up">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <div class="contact-info-label">Standort</div>
+            <div class="contact-info-value">Oberpfalz, Bayern<br>Standorte in Illschwang, Wolfertsfeld & Lieritzhofen</div>
+          </div>
+        </div>
+        <div class="contact-info-item fade-up">
+          <div class="contact-info-icon">🕐</div>
+          <div>
+            <div class="contact-info-label">Erreichbarkeit</div>
+            <div class="contact-info-value">Wir sind eine Familienimkerei und melden uns so schnell wie möglich. Bitte haben Sie Verständnis für kurze Wartezeiten.</div>
+          </div>
+        </div>
+
+        <div class="fade-up" style="background:var(--cream-dark);border-radius:12px;padding:24px;margin-top:2rem;border-left:4px solid var(--honey)">
+          <h4 style="font-family:var(--font-serif);color:var(--brown-deep);margin-bottom:0.5rem">🛒 Bestellungen</h4>
+          <p style="color:var(--text-light);font-size:0.9rem;margin:0;line-height:1.7">Für Honigbestellungen nennen Sie uns bitte gewünschte Sorte, Menge und Ihre Kontaktdaten. Wir melden uns schnellstmöglich.</p>
+        </div>
+      </div>
+
+      <!-- Form Column -->
+      <div class="fade-up">
+        <div class="contact-form">
+          <h3 style="font-family:var(--font-serif);color:var(--brown-deep);font-size:1.5rem;margin-bottom:0.3rem">Nachricht senden</h3>
+          <p style="color:var(--text-light);font-size:0.88rem;margin-bottom:28px">Alle mit * markierten Felder sind Pflichtfelder.</p>
+          <!-- Netlify Form -->
+          <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
+            <input type="hidden" name="bot-field" style="display:none">
+            <div class="form-group">
+              <label for="name">Ihr Name *</label>
+              <input type="text" id="name" name="name" placeholder="Max Mustermann" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">E-Mail-Adresse *</label>
+              <input type="email" id="email" name="email" placeholder="max@beispiel.de" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="subject">Betreff</label>
+              <select id="subject" name="subject">
+                <option value="">Bitte wählen…</option>
+                <option value="Honigbestellung">Honigbestellung</option>
+                <option value="Anfrage Bienenvolk">Anfrage Bienenvolk / Schwarm</option>
+                <option value="Allgemeine Frage">Allgemeine Frage</option>
+                <option value="Imkereizubehör">Imkereizubehör (Mittelwände)</option>
+                <option value="Sonstiges">Sonstiges</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Ihre Nachricht *</label>
+              <textarea id="message" name="message" placeholder="Ihre Nachricht an uns…" required></textarea>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:12px">
+              <input type="checkbox" id="privacy" name="privacy" required style="width:auto;margin-top:3px">
+              <label for="privacy" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:0.85rem;color:var(--text-light)">Ich habe die <a href="privacy.html" style="color:var(--honey-dark)">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu. *</label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;font-size:1rem;padding:14px">
+              📨 Nachricht senden
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">🐝 Imkerei Stöcker</div>
+      <div class="logo-sub-text">Honig aus der Oberpfalz</div>
+      <p>Natürlicher Honig von glücklichen Bienen.</p>
+    </div>
+    <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Die Imker</a></li><li><a href="locations.html">Standorte</a></li><li><a href="shop.html">Laden</a></li><li><a href="blog/index.html">Blog</a></li></ul></div>
+    <div class="footer-col"><h4>Rechtliches</h4><ul><li><a href="impressum.html">Impressum</a></li><li><a href="privacy.html">Datenschutz</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4>
+      <div class="footer-contact-item">📞 <a href="tel:+4996661888809">09666 – 188809</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2019–2026 Imkerei Stöcker · Alle Rechte vorbehalten</p>
+    <div class="footer-bottom-links"><a href="impressum.html">Impressum</a><a href="privacy.html">Datenschutz</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unsere Bienenstandorte in Illschwang, Wolfertsfeld und Lieritzhofen – fest verwurzelt in der Oberpfälzer Natur.">
+  <title>Standorte – Imkerei Stöcker</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+<div id="cookie-banner">
+  <p>🍪 Keine werblichen Cookies – entspanntes Surfen. Viel Spaß!</p>
+  <button id="cookie-accept" class="btn btn-primary">Alles klar!</button>
+</div>
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="logo-icon">🐝</span>
+      <div class="nav-logo-text">
+        <span class="logo-main">Imkerei Stöcker</span>
+        <span class="logo-sub">Honig aus der Oberpfalz</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Die Imker</a>
+      <a href="locations.html" class="active">Standorte</a>
+      <a href="shop.html">Laden</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="gallery.html">Galerie</a>
+    </div>
+    <div class="nav-contact">
+      <a href="tel:+4996661888809">📞 09666 – 188809</a>
+      <a href="mailto:info@imkerei-stoecker.de">✉️ info@imkerei-stoecker.de</a>
+    </div>
+    <button class="hamburger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Standorte</div>
+  <h1>Unsere Standorte</h1>
+  <p>Wir betreiben keine Wanderimkerei – unsere Bienen stehen fest verwurzelt in ihrer Heimat</p>
+</div>
+
+<section class="section">
+  <div class="container">
+    <!-- Standort-Übersicht Karten -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-bottom:60px">
+      <div class="fade-up" style="background:var(--honey);border-radius:12px;padding:30px;text-align:center;color:var(--brown-deep)">
+        <div style="font-size:2.5rem;margin-bottom:0.5rem">📍</div>
+        <h3 style="font-size:1.5rem;margin-bottom:0.3rem">Illschwang</h3>
+        <div style="font-size:2rem;font-weight:700;font-family:var(--font-serif)">3</div>
+        <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;opacity:.8">Bienenvölker</div>
+      </div>
+      <div class="fade-up" style="background:var(--brown-mid);border-radius:12px;padding:30px;text-align:center;color:var(--cream)">
+        <div style="font-size:2.5rem;margin-bottom:0.5rem">📍</div>
+        <h3 style="font-size:1.5rem;margin-bottom:0.3rem;color:var(--honey-light)">Wolfertsfeld</h3>
+        <div style="font-size:2rem;font-weight:700;font-family:var(--font-serif);color:var(--honey-light)">17</div>
+        <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;opacity:.8">Bienenvölker</div>
+      </div>
+      <div class="fade-up" style="background:var(--green);border-radius:12px;padding:30px;text-align:center;color:var(--cream)">
+        <div style="font-size:2.5rem;margin-bottom:0.5rem">📍</div>
+        <h3 style="font-size:1.5rem;margin-bottom:0.3rem;color:var(--honey-light)">Lieritzhofen</h3>
+        <div style="font-size:2rem;font-weight:700;font-family:var(--font-serif);color:var(--honey-light)">9</div>
+        <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:.1em;opacity:.8">Bienenvölker</div>
+      </div>
+    </div>
+
+    <!-- Dynamisch aus data.json befüllt -->
+    <div id="locations-container">
+      <div style="text-align:center;padding:40px;color:var(--text-light)">Standorte werden geladen…</div>
+    </div>
+  </div>
+</section>
+
+<!-- Philosophy hint -->
+<section class="news-teaser" style="background:linear-gradient(135deg,var(--brown-deep),var(--brown-mid))">
+  <div class="container">
+    <div class="bee-icon">🏡</div>
+    <h2 style="color:var(--honey-light)">Keine Wanderimkerei</h2>
+    <p style="color:var(--cream-dark)">Unsere Bienenvölker stehen immer am gleichen Standort. Wir wollen unseren Bienen den Stress von Transporten ersparen und sind jedes Jahr gespannt, welche Honigsorten uns die jeweilige Trachtlage beschert.</p>
+    <a href="about.html" class="btn btn-white">Mehr über uns →</a>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <button class="lightbox-prev" id="lightbox-prev">‹</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="">
+    <button class="lightbox-next" id="lightbox-next">›</button>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">🐝 Imkerei Stöcker</div>
+      <div class="logo-sub-text">Honig aus der Oberpfalz</div>
+      <p>Natürlicher Honig von glücklichen Bienen.</p>
+    </div>
+    <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Die Imker</a></li><li><a href="locations.html">Standorte</a></li><li><a href="shop.html">Laden</a></li><li><a href="blog/index.html">Blog</a></li></ul></div>
+    <div class="footer-col"><h4>Rechtliches</h4><ul><li><a href="impressum.html">Impressum</a></li><li><a href="privacy.html">Datenschutz</a></li><li><a href="contact.html">Kontakt</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4>
+      <div class="footer-contact-item">📞 <a href="tel:+4996661888809">09666 – 188809</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2019–2026 Imkerei Stöcker · Alle Rechte vorbehalten</p>
+    <div class="footer-bottom-links"><a href="impressum.html">Impressum</a><a href="privacy.html">Datenschutz</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

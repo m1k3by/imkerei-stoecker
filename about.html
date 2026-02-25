@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Familie Stöcker – die Imker hinter dem Honig. Lernen Sie Horst, Martina, Michael und das ganze Team kennen.">
+  <title>Die Imker – Imkerei Stöcker</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+<!-- COOKIE BANNER -->
+<div id="cookie-banner">
+  <p>🍪 Kein werbliches Tracking – ganz entspannt surfen. Viel Spaß wünscht Familie Stöcker!</p>
+  <button id="cookie-accept" class="btn btn-primary">Alles klar!</button>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="logo-icon">🐝</span>
+      <div class="nav-logo-text">
+        <span class="logo-main">Imkerei Stöcker</span>
+        <span class="logo-sub">Honig aus der Oberpfalz</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">Die Imker</a>
+      <a href="locations.html">Standorte</a>
+      <a href="shop.html">Laden</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="gallery.html">Galerie</a>
+    </div>
+    <div class="nav-contact">
+      <a href="tel:+4996661888809">📞 09666 – 188809</a>
+      <a href="mailto:info@imkerei-stoecker.de">✉️ info@imkerei-stoecker.de</a>
+    </div>
+    <button class="hamburger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Die Imker</div>
+  <h1>Die Imker</h1>
+  <p>Familie Stöcker – Menschen die mit Leidenschaft imkern und die Biene lieben</p>
+</div>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="max-width:760px;margin:0 auto 60px">
+      <h2 class="section-heading fade-up">Eine Familie, eine Leidenschaft</h2>
+      <div class="divider"></div>
+      <p class="fade-up" style="color:var(--text-light);font-size:1.05rem;line-height:1.9">Was als familiäres Hobby begann, ist heute eine Herzensangelegenheit geworden. Familie Stöcker aus der Oberpfalz betreibt ihre Imkerei mit dem festen Grundsatz: Pro Biene, nicht pro Honigertrag.</p>
+    </div>
+    <!-- TEAM GRID – dynamisch aus data.json geladen -->
+    <div class="team-grid" id="team-grid">
+      <!-- wird via JS befüllt -->
+      <div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-light)">Team wird geladen…</div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY SECTION -->
+<section class="section section-alt">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center">
+      <div class="fade-up">
+        <h2 class="section-heading">Wie alles begann</h2>
+        <div class="divider" style="margin-left:0"></div>
+        <p style="color:var(--text-light);line-height:1.9">„Papa, du gehst doch jetzt schon Teilzeit in die Arbeit, wäre Bienern denn nicht ein cooles Hobby?" – Mit diesen Worten des Jüngsten begann die Geschichte der Imkerei Stöcker.</p>
+        <p style="color:var(--text-light);line-height:1.9">Was als einfaches Experiment startete, entwickelte sich schnell zu einer Familienangelegenheit. Heute betreibt Familie Stöcker über 29 Bienenvölker an drei Standorten in der Oberpfalz.</p>
+        <p style="color:var(--text-light);line-height:1.9">Das Besondere: Die Familie teilt eine gemeinsame Philosophie, die die Biene in den Vordergrund stellt – und nicht den Ertrag. Keine Wanderimkerei, kein unnötiger Stress für die Tiere.</p>
+        <a href="locations.html" class="btn btn-primary" style="margin-top:1rem">Unsere Standorte →</a>
+      </div>
+      <div class="fade-up" style="background:linear-gradient(135deg,#CC8800,#7A3510);border-radius:12px;padding:40px;color:white;text-align:center">
+        <div style="font-size:4rem;margin-bottom:1rem">🐝</div>
+        <div style="font-family:var(--font-serif);font-size:3rem;font-weight:700;color:#F0B429;line-height:1">29+</div>
+        <div style="font-size:0.85rem;letter-spacing:0.15em;text-transform:uppercase;opacity:0.85;margin:0.5rem 0 2rem">Bienenvölker</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:center">
+          <div><div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:#F0B429">3</div><div style="font-size:0.78rem;opacity:0.8;text-transform:uppercase;letter-spacing:.1em">Standorte</div></div>
+          <div><div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:#F0B429">7+</div><div style="font-size:0.78rem;opacity:0.8;text-transform:uppercase;letter-spacing:.1em">Jahre Erfahrung</div></div>
+          <div><div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:#F0B429">∞</div><div style="font-size:0.78rem;opacity:0.8;text-transform:uppercase;letter-spacing:.1em">Leidenschaft</div></div>
+          <div><div style="font-family:var(--font-serif);font-size:2rem;font-weight:700;color:#F0B429">0</div><div style="font-size:0.78rem;opacity:0.8;text-transform:uppercase;letter-spacing:.1em">Wanderungen</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philosophy">
+  <div class="container">
+    <h2 class="section-heading fade-up text-center">Pro Biene – unsere Haltung</h2>
+    <div class="divider"></div>
+    <p class="philosophy-text fade-up">
+      Unsere Bienen werden nicht als Produktionsmittel betrachtet, sondern als Mitgeschöpfe, die es zu achten und zu schützen gilt. Eine gesunde Biene ist die Grundlage für guten Honig – nicht umgekehrt.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">🐝 Imkerei Stöcker</div>
+      <div class="logo-sub-text">Honig aus der Oberpfalz</div>
+      <p>Natürlicher Honig von glücklichen Bienen – produziert mit Sorgfalt und Liebe zur Natur.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Die Imker</a></li>
+        <li><a href="locations.html">Standorte</a></li>
+        <li><a href="shop.html">Laden</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="privacy.html">Datenschutzerklärung</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <div class="footer-contact-item">📞 <a href="tel:+4996661888809">09666 – 188809</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+      <div class="footer-contact-item">📍 Oberpfalz, Bayern</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2019–2026 Imkerei Stöcker · Michael Stöcker · Alle Rechte vorbehalten</p>
+    <div class="footer-bottom-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="privacy.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <button class="lightbox-prev" id="lightbox-prev">‹</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="">
+    <button class="lightbox-next" id="lightbox-next">›</button>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

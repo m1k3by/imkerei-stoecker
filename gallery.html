@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galerie der Imkerei Stöcker – Bilder aus dem Alltag unserer Imkerei, unserer Bienen und der wunderschönen Oberpfalz.">
+  <title>Galerie – Imkerei Stöcker</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner">
+  <p>🍪 Kein werbliches Tracking – ganz entspannt surfen. Viel Spaß wünscht Familie Stöcker!</p>
+  <button id="cookie-accept" class="btn btn-primary">Alles klar!</button>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="logo-icon">🐝</span>
+      <div class="nav-logo-text">
+        <span class="logo-main">Imkerei Stöcker</span>
+        <span class="logo-sub">Honig aus der Oberpfalz</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Die Imker</a>
+      <a href="locations.html">Standorte</a>
+      <a href="shop.html">Laden</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="gallery.html" class="active">Galerie</a>
+    </div>
+    <div class="nav-contact">
+      <a href="tel:+4996661888809">📞 09666 – 188809</a>
+      <a href="mailto:info@imkerei-stoecker.de">✉️ info@imkerei-stoecker.de</a>
+    </div>
+    <button class="hamburger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Galerie</div>
+  <h1>Galerie</h1>
+  <p>Einblicke in unsere Imkerei – Bienen, Honig und die Oberpfalz</p>
+</div>
+
+<!-- GALLERY SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="max-width:700px;margin:0 auto 50px">
+      <h2 class="section-heading fade-up">Impressionen aus dem Bienenalltag</h2>
+      <div class="divider"></div>
+      <p class="fade-up" style="color:var(--text-light);font-size:1rem">Hier sammeln wir Bilder aus dem Leben unserer Bienen, von der Ernte, den Standorten und dem Alltag der Familie Stöcker.</p>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- wird via JS aus data.json geladen -->
+      <div id="gallery-loading" style="column-span:all;text-align:center;padding:60px 0;color:var(--text-light)">
+        <div style="font-size:3rem;margin-bottom:1rem">🐝</div>
+        <p>Galerie wird geladen …</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Bildvorschau">
+  <div class="lightbox-inner">
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Vorheriges Bild">&#8592;</button>
+    <img id="lightbox-img" src="" alt="Galerie-Bild" class="lightbox-img" style="transition:opacity 0.3s ease">
+    <button class="lightbox-next" id="lightbox-next" aria-label="Nächstes Bild">&#8594;</button>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Schließen">&#10005;</button>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">🐝 Imkerei Stöcker</div>
+      <div class="logo-sub-text">Honig aus der Oberpfalz</div>
+      <p>Familiäre Imkerei aus Illschwang. Natürlich, ehrlich und mit Herz – seit 2016.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Die Imker</a></li>
+        <li><a href="locations.html">Standorte</a></li>
+        <li><a href="shop.html">Laden</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <ul>
+        <li><a href="https://imkerei-stoecker.de/?page_id=157" target="_blank" rel="noopener">Impressum</a></li>
+        <li><a href="https://imkerei-stoecker.de/?page_id=3" target="_blank" rel="noopener">Datenschutz</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <div class="footer-contact-item">📞 <a href="tel:+4996661888809">09666 – 188809</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2019–2026 Imkerei Stöcker – Michael Stöcker. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

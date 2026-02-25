@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unser Honig-Laden – Sommerhonig, Waldhonig, Blütenhonig, Melezitosehonig und mehr von der Imkerei Stöcker aus der Oberpfalz.">
+  <title>Laden – Imkerei Stöcker</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+<div id="cookie-banner">
+  <p>🍪 Keine werblichen Cookies – entspanntes Surfen!</p>
+  <button id="cookie-accept" class="btn btn-primary">Alles klar!</button>
+</div>
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="logo-icon">🐝</span>
+      <div class="nav-logo-text">
+        <span class="logo-main">Imkerei Stöcker</span>
+        <span class="logo-sub">Honig aus der Oberpfalz</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Die Imker</a>
+      <a href="locations.html">Standorte</a>
+      <a href="shop.html" class="active">Laden</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="gallery.html">Galerie</a>
+    </div>
+    <div class="nav-contact">
+      <a href="tel:+4996661888809">📞 09666 – 188809</a>
+      <a href="mailto:info@imkerei-stoecker.de">✉️ info@imkerei-stoecker.de</a>
+    </div>
+    <button class="hamburger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Laden</div>
+  <h1>Unser Laden</h1>
+  <p>Unser Honig schmeckt lecker – natürlich einfach gut</p>
+</div>
+
+<!-- INFO BANNER -->
+<div style="background:var(--cream-dark);border-bottom:2px solid var(--honey);padding:18px 20px;text-align:center">
+  <p style="margin:0;color:var(--brown-mid);font-size:0.92rem">🛒 <strong>Kein Online-Warenkorb</strong> – Bestellungen & Anfragen bitte per <a href="contact.html" style="color:var(--honey-dark);font-weight:700">Kontaktformular</a> oder <a href="tel:+4996661888809" style="color:var(--honey-dark);font-weight:700">Telefonisch</a>.</p>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:50px">
+      <h2 class="section-heading fade-up">Unsere Produkte</h2>
+      <div class="divider"></div>
+      <p class="fade-up" style="color:var(--text-light);max-width:600px;margin:0 auto">Alle Honigsorten werden direkt von unseren Bienenvölkern geerntet, schonend verarbeitet und ohne Zusatzstoffe abgefüllt.</p>
+    </div>
+    <!-- Dynamisch aus data.json befüllt -->
+    <div class="products-grid" id="products-grid">
+      <div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-light)">Produkte werden geladen…</div>
+    </div>
+  </div>
+</section>
+
+<!-- PURCHASE INFO -->
+<section class="section section-alt">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px">
+      <div class="fade-up" style="text-align:center;padding:30px">
+        <div style="font-size:2.5rem;margin-bottom:1rem">🚗</div>
+        <h3 style="font-family:var(--font-serif);color:var(--brown-deep);margin-bottom:0.5rem">Direktkauf</h3>
+        <p style="color:var(--text-light);font-size:0.9rem">Besuchen Sie uns direkt und holen Sie Ihren Honig frisch ab. Termin nach Vereinbarung.</p>
+      </div>
+      <div class="fade-up" style="text-align:center;padding:30px">
+        <div style="font-size:2.5rem;margin-bottom:1rem">📞</div>
+        <h3 style="font-family:var(--font-serif);color:var(--brown-deep);margin-bottom:0.5rem">Telefonische Bestellung</h3>
+        <p style="color:var(--text-light);font-size:0.9rem">Rufen Sie uns an: <a href="tel:+4996661888809" style="color:var(--honey-dark);font-weight:700">09666 – 188809</a></p>
+      </div>
+      <div class="fade-up" style="text-align:center;padding:30px">
+        <div style="font-size:2.5rem;margin-bottom:1rem">✉️</div>
+        <h3 style="font-family:var(--font-serif);color:var(--brown-deep);margin-bottom:0.5rem">Per E-Mail</h3>
+        <p style="color:var(--text-light);font-size:0.9rem">Schreiben Sie uns: <a href="mailto:info@imkerei-stoecker.de" style="color:var(--honey-dark);font-weight:700">info@imkerei-stoecker.de</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">🐝 Imkerei Stöcker</div>
+      <div class="logo-sub-text">Honig aus der Oberpfalz</div>
+      <p>Natürlicher Honig von glücklichen Bienen.</p>
+    </div>
+    <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Die Imker</a></li><li><a href="locations.html">Standorte</a></li><li><a href="shop.html">Laden</a></li><li><a href="blog/index.html">Blog</a></li></ul></div>
+    <div class="footer-col"><h4>Rechtliches</h4><ul><li><a href="impressum.html">Impressum</a></li><li><a href="privacy.html">Datenschutz</a></li><li><a href="contact.html">Kontakt</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4>
+      <div class="footer-contact-item">📞 <a href="tel:+4996661888809">09666 – 188809</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:info@imkerei-stoecker.de">info@imkerei-stoecker.de</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2019–2026 Imkerei Stöcker · Alle Rechte vorbehalten</p>
+    <div class="footer-bottom-links"><a href="impressum.html">Impressum</a><a href="privacy.html">Datenschutz</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
