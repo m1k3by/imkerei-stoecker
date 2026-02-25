@@ -329,14 +329,21 @@ async function initBlogPost() {
   const depth = window.location.pathname.includes('/blog/') ? '../' : '';
 
   try {
-    const res  = await fetch(depth + 'assets/data/data.json');
-    const data = await res.json();
+    let data;
+    if (window.BLOG_DATA) {
+      data = window.BLOG_DATA;
+    } else {
+      const res = await fetch(depth + 'assets/data/data.json');
+      data = await res.json();
+    }
     const post = data.blogPosts.find(p => p.id == id) || data.blogPosts[0];
 
     document.title = post.title + ' — Imkerei Stöcker';
-    $('#post-title') && (document.getElementById('post-title').textContent = post.title);
-    $('#post-meta')  && (document.getElementById('post-meta').innerHTML = `<span>📅 ${post.date}</span> &nbsp;•&nbsp; <span>✍️ ${post.author}</span> &nbsp;•&nbsp; <span>🏷️ ${post.category}</span>`);
-    article.innerHTML = post.content || `<p>${post.excerpt}</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Die Bienen sind fleißige Wesen, die täglich für uns arbeiten und unsere Natur bereichern. Ihre Arbeit ist unermesslich wertvoll für das Ökosystem.</p><blockquote>Unsere Bienen sind der Mittelpunkt unserer Familie und unserer Leidenschaft für die Natur.</blockquote><p>Mehr Informationen folgen in Kürze.</p>`;
+    const titleEl = document.getElementById('post-title');
+    if (titleEl) titleEl.textContent = post.title;
+    const metaEl = document.getElementById('post-meta');
+    if (metaEl) metaEl.innerHTML = `<span>📅 ${post.date}</span> &nbsp;•&nbsp; <span>✍️ ${post.author}</span> &nbsp;•&nbsp; <span>🏷️ ${post.category}</span>`;
+    article.innerHTML = post.content || `<p>${post.excerpt}</p>`;
   } catch(e) {
     article.innerHTML = '<p>Artikel konnte nicht geladen werden.</p>';
   }

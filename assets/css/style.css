@@ -8,19 +8,19 @@
 
 /* ---------- CSS Variables ---------- */
 :root {
-  --honey:       #CC8800;
-  --honey-dark:  #A66C00;
-  --honey-light: #F0B429;
-  --brown-deep:  #2A1A0A;
-  --brown-mid:   #5C3317;
-  --brown-light: #8B5E3C;
+  --honey:       #D4891A;
+  --honey-dark:  #B5720F;
+  --honey-light: #EDAB3A;
+  --brown-deep:  #1A0C03;
+  --brown-mid:   #5A2D0A;
+  --brown-light: #8C5417;
   --cream:       #FFFFFF;
-  --cream-dark:  #F5EFE0;
+  --cream-dark:  #F5EDD8;
   --green:       #4E7A35;
-  --text:        #1F1200;
-  --text-light:  #6B4C2A;
+  --text:        #1A0C03;
+  --text-light:  #7A5C3A;
   --white:       #FFFFFF;
-  --shadow:      rgba(42, 26, 10, 0.13);
+  --shadow:      rgba(26, 12, 3, 0.13);
   --font-serif:  'Playfair Display', Georgia, serif;
   --font-sans:   'Lato', 'Helvetica Neue', sans-serif;
   --radius:      8px;
@@ -104,7 +104,7 @@ ul { list-style: none; }
   border-color: var(--honey-dark);
   color: var(--white);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(204, 136, 0, 0.4);
+  box-shadow: 0 6px 20px rgba(212, 137, 26, 0.4);
 }
 .btn-outline {
   background: transparent;
@@ -154,7 +154,7 @@ ul { list-style: none; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 1000;
-  background: rgba(42, 26, 10, 0.97);
+  background: rgba(26, 12, 3, 0.97);
   backdrop-filter: blur(8px);
   padding: 0 20px;
   transition: all var(--transition);
@@ -207,7 +207,7 @@ ul { list-style: none; }
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--honey-light);
-  background: rgba(204, 136, 0, 0.15);
+  background: rgba(212, 137, 26, 0.15);
 }
 
 .nav-contact {
@@ -276,7 +276,7 @@ ul { list-style: none; }
 .hero-slide-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(42,26,10,0.7) 0%, rgba(42,26,10,0.3) 100%);
+  background: linear-gradient(135deg, rgba(26,12,3,0.7) 0%, rgba(26,12,3,0.3) 100%);
 }
 .hero-content {
   position: relative;
@@ -501,7 +501,7 @@ ul { list-style: none; }
 .impression-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(42,26,10,0);
+  background: rgba(26,12,3,0);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -513,7 +513,7 @@ ul { list-style: none; }
   opacity: 0;
   transition: opacity var(--transition);
 }
-.impression-item:hover .impression-overlay { background: rgba(42,26,10,0.4); }
+.impression-item:hover .impression-overlay { background: rgba(26,12,3,0.4); }
 .impression-item:hover .impression-overlay span { opacity: 1; }
 
 /* ============================================================
@@ -900,7 +900,7 @@ ul { list-style: none; }
 .gallery-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(42,26,10,0);
+  background: rgba(26,12,3,0);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -910,7 +910,7 @@ ul { list-style: none; }
   transition: all var(--transition);
 }
 .gallery-item:hover .gallery-overlay {
-  background: rgba(42,26,10,0.4);
+  background: rgba(26,12,3,0.4);
   opacity: 1;
 }
 
@@ -974,7 +974,7 @@ ul { list-style: none; }
   align-items: center;
   justify-content: center;
 }
-.lightbox-prev:hover, .lightbox-next:hover { background: rgba(204,136,0,0.4); }
+.lightbox-prev:hover, .lightbox-next:hover { background: rgba(212,137,26,0.4); }
 .lightbox-prev { left: -70px; }
 .lightbox-next { right: -70px; }
 .lightbox-caption {

@@ -3,10 +3,10 @@
   <rect x="0" y="0" width="600" height="400" fill="url(#grad)"/>
   <defs>
     <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#F0B429;stop-opacity:0.5"/>
-      <stop offset="100%" style="stop-color:#CC8800;stop-opacity:0.3"/>
+      <stop offset="0%" style="stop-color:#EDAB3A;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#D4891A;stop-opacity:0.3"/>
     </linearGradient>
   </defs>
-  <text x="300" y="190" font-family="Georgia,serif" font-size="60" text-anchor="middle" fill="#CC8800" opacity="0.7">🐝</text>
-  <text x="300" y="240" font-family="Georgia,serif" font-size="18" text-anchor="middle" fill="#5C3317" opacity="0.8">Imkerei Stöcker</text>
+  <text x="300" y="190" font-family="Georgia,serif" font-size="60" text-anchor="middle" fill="#D4891A" opacity="0.7">🐝</text>
+  <text x="300" y="240" font-family="Georgia,serif" font-size="18" text-anchor="middle" fill="#5A2D0A" opacity="0.8">Imkerei Stöcker</text>
 </svg>
